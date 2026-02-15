@@ -1,0 +1,12 @@
+tests:
+  - name: "needle_haystack"
+    enabled: true
+    config:
+      context_sizes: [1000, 2000, 5000]
+      needle_object: "husindnd"
+      max_insertions: 5
+
+  - name: "hallucination"
+    enabled: true
+    config:
+      text_length: 5000

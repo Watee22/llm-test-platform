@@ -1,0 +1,8 @@
+llm:
+  provider: "openai"
+  api_key: "sk-mock-key"
+  model: "gpt-4-mock"
+
+execution:
+  mode: "sequential"
+  output_dir: "./results"
